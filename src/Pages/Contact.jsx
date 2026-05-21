@@ -2,7 +2,8 @@ import React from "react";
 import styled from "styled-components";
 import { FiMapPin, FiPhone, FiMail, FiClock, FiSend } from "react-icons/fi";
 import Navbar from "../Component/Navbar/Navbar";
-import CTAAndFooter from "../Component/footer/footer";
+import CTAAndFooter from "../Component/Footer/footer";
+
 
 const Section = styled.section`
 

@@ -3,6 +3,7 @@ import styled, { css, keyframes } from "styled-components";
 import Navbar from "../Component/Navbar/navbar";
 import HrGearPump from "../assets/Images/bck1.png";
 import GearPUMP from "../assets/Images/bck2.png";
+import CTAAndFooter from "../Component/Footer/footer";
 
 /* ─── Animations ─────────────────────────────────────────── */
 const fadeUp = keyframes`
@@ -17,7 +18,7 @@ const slideUp = keyframes`
 
 /* ─── Page Shell ─────────────────────────────────────────── */
 const Page = styled.div`
-  padding: 100px 40px 80px;
+  padding: 100px 40px 0px 40px;
   background: #fff;
   font-family: "DM Sans", sans-serif;
   min-height: 100vh;
@@ -667,7 +668,9 @@ export default function ProductPage() {
             <ProductCard key={p.id} product={p} delay={`${0.1 + i * 0.15}s`} />
           ))}
         </Grid>
-      </Page>
+        </Page>
+        <CTAAndFooter/>
+      
     </>
   );
 }

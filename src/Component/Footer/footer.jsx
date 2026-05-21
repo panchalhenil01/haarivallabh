@@ -455,9 +455,12 @@ export default function CTAAndFooter() {
           <div>
             <ColHeading>Quick Links</ColHeading>
             <LinkList>
-              {["Home", "About Us", "Products", "Contact"].map((item) => (
-                <LinkItem key={item}><a href="#">{item}</a></LinkItem>
-              ))}
+            
+                <LinkItem><a href="/">Home</a></LinkItem>
+                <LinkItem><a href="/about">About</a></LinkItem>
+                <LinkItem><a href="/products">Products</a></LinkItem>
+                <LinkItem><a href="/contact">Contact</a></LinkItem>
+              {/* ))} */}
             </LinkList>
           </div>
 

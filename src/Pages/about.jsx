@@ -1,8 +1,9 @@
 import React, { useEffect, useRef, useState } from "react";
-import Navbar from "../Component/Navbar/navbar";
-import CTAAndFooter from "../Component/footer/footer";
+
 import productImage from "../assets/Images/bck2.png";
 import styled, { keyframes, css } from "styled-components";
+import Navbar from "../Component/Navbar/Navbar";
+import CTAAndFooter from "../Component/Footer/footer";
 
 /* ─────────────────────────────────────────────────────────────
    KEYFRAME ANIMATIONS
@@ -429,7 +430,7 @@ const About = () => {
 
   return (
     <PageWrapper>
-      <Navbar />
+      <Navbar/>
 
       <AboutWrapper>
         
@@ -515,7 +516,7 @@ const About = () => {
         </StatsSidebar> */}
       </AboutWrapper>
 
-      <CTAAndFooter />
+      <CTAAndFooter/>
     </PageWrapper>
   );
 };
