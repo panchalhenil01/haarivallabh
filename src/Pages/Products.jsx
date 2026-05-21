@@ -1,9 +1,10 @@
 import React, { useState } from "react";
 import styled, { css, keyframes } from "styled-components";
-import Navbar from "../Component/Navbar/navbar";
+
 import HrGearPump from "../assets/Images/bck1.png";
 import GearPUMP from "../assets/Images/bck2.png";
 import CTAAndFooter from "../Component/Footer/footer";
+import Navbar from "../Component/Navbar/Navbar";
 
 /* ─── Animations ─────────────────────────────────────────── */
 const fadeUp = keyframes`
@@ -647,7 +648,7 @@ function ProductCard({ product, delay }) {
 export default function ProductPage() {
   return (
     <>
-      <Navbar />
+      <Navbar/>
       <Page>
         <HeadingArea>
           <HeadingInner>

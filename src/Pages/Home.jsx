@@ -3,15 +3,16 @@ import Hero from '../Component/Hero'
 import StatsSection from '../Component/stats/stats';
 import FeaturedProducts from '../Component/featured/featured';
 import WhyHRIPumps from '../Component/whychoose/whychoose';
-import CTAAndFooter from '../Component/footer/footer';
-import Navbar from '../Component/Navbar/navbar';
+import Navbar from '../Component/Navbar/Navbar';
+import CTAAndFooter from '../Component/Footer/footer';
+
 
 
 
 const Home = () => {
   return (
     <>
-       <Navbar/>
+    <Navbar/>
         <Hero/>
         <StatsSection/>
         <FeaturedProducts/>

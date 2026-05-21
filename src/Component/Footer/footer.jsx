@@ -31,7 +31,7 @@ const CTASection = styled.section`
   text-align: center;
   box-sizing: border-box;
   overflow: hidden;
-  font-family: "Segoe UI", system-ui, sans-serif;
+  font-family: "DM Sans", sans-serif;
 
   /* subtle radial glow */
   &::before {
