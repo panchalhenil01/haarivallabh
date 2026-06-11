@@ -141,7 +141,8 @@ export const PrimaryBtn = styled.button`
   transition: 0.3s;
   
   &:hover {
-    background: #e14e22;
+    background: #DCE5FF;
+    color: #1a3399;
     transform: translateY(-3px);
   }
 
@@ -174,11 +175,12 @@ export const SecondaryBtn = styled.button`
   border-radius: 8px;
   cursor: pointer;
   font-weight: 600;
+  transition: 0.3s;
  color: #1a3399;
   &:hover {
-    background: ;
-    border-color: rgba(255,255,255,0.75);
-    transform: translateY(-2px);
+ background: #1a3399;
+ color: #e8edff;
+    transform: translateY(-3px);
   }
 
   @media (max-width: 480px) {

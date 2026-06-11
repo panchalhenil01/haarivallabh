@@ -246,14 +246,14 @@ const products = [
   {
     tag: "Gear Pump",
     name: "S.S Gear Pump",
-    image: image1,
+    image: image2,
     description: "Model HRS — Stainless Steel Rotary Gear Pump.",
   },
   {
     tag: "Gear Pump",
     name: "HR Series Gear Pump",
-    image: image2,
-    description: "Model FM — Cast Iron Rotary Gear Pump.",
+    image: image1,
+    description: "Model HR — Cast Iron Rotary Gear Pump.",
   },
 ];
 

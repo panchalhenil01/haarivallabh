@@ -425,8 +425,8 @@ export default function CTAAndFooter() {
             solution for your application. Get in touch today.
           </CTASubtitle>
           <CTAButtons>
-            <BtnPrimary href="#">Request a Quote &nbsp;→</BtnPrimary>
-            <BtnSecondary href="#">Browse Products</BtnSecondary>
+            <BtnPrimary onClick={() => navigate('/contact')}>Request a Quote &nbsp;→</BtnPrimary>
+            <BtnSecondary onClick={() => navigate('/products')}>Browse Products</BtnSecondary>
           </CTAButtons>
         </CTAInner>
       </CTASection>

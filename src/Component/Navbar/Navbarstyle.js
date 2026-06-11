@@ -10,6 +10,7 @@ export const Nav = styled.div`
   max-width: 1300px;
   font-family: "DM Sans", sans-serif;
   z-index: 1000;
+
 `;
 
 export const Container = styled.div`
@@ -38,13 +39,12 @@ export const LogoImag = styled.img`
 
 export const NavLinks = styled.div`
   display: flex;
-  // gap: 30px;
   align-items: center;
   justify-content: center;
   flex: 1;
 
   @media (max-width: 768px) {
-    position: absolute;
+    position: fixed;        /* ← change absolute → fixed */
     top: 80px;
     left: 0;
     height: 80vh;
@@ -53,8 +53,9 @@ export const NavLinks = styled.div`
     flex-direction: column;
     padding: 30px 0;
     gap: 20px;
-    transform: ${({ $open }) => $open ? "translateX(0)" : "translateX(200%)"};
-    transition: 0.8s;
+    transform: ${({ $open }) => $open ? "translateX(0)" : "translateX(100%)"};
+    transition: transform 0.3s ease;   /* ← smoother, only transition transform */
+    z-index: 999;
   }
 `;
 
@@ -78,7 +79,7 @@ export const StyledLink = styled(Link)`
   bottom: 0;
   width: 0%;
   height: 2px;
-  background: #fff;
+  background: #2563eb;
   transition: all 0.3s ease;
   transform: translateX(-50%);
 }

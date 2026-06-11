@@ -24,9 +24,6 @@ import { useNavigate } from "react-router-dom";
  height: 100vh;
  align-items: center;
  padding: 0 50px 0 50px; 
- background-image: url(${background2});
- background-size: cover;
- background-repeat: no-repeat;
 
   @media (max-width: 768px) {
     flex-direction: column;
